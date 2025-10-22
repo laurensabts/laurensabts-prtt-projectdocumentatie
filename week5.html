@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homepage - Laurens Abts</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <style>
+        /* Algemene reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #000000;
+            color: #000000;
+        }
+
+        header {
+            background-color: #2b124c;
+            color:#ffffff;
+            text-align: center;
+            padding: 0.5rem 0;
+        }
+
+        /* Navigatiebalk */
+        nav {
+            background: #05161a
+        }
+
+        nav ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            list-style: none;
+            padding: 0.75rem 0;
+            margin: 0;
+        }
+
+        nav li {
+            margin: 0 60px;
+        }
+
+        nav a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.5rem;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #0c93d7;
+        }
+
+        /* Inhoud */
+        .container {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .title {
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-bottom: 0rem;
+        }
+
+        h1, h2 {
+            margin-bottom: 0.5rem;
+        }
+        a {
+            color: #0077cc;
+        }
+
+        a:hover {
+            color: #005fa3;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 20px;
+            background: #fafafa;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #f2f2f2;
+            padding: 0.5rem;
+            margin-top: 3rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h2>Laurens Abts</h2>
+        <!-- Navigatiebalk -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li> 
+                <li><a href="week1.html">Week 1</a></li>
+                <li><a href="week2.html">Week 2</a></li>
+                <li><a href="week3.html">Week 3</a></li>
+                <li><a href="week4.html">Week 4</a></li>
+                <li><a href="week5.html" class="active">Week 5</a></li>
+                <li><a href="week6.html">Week 6</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <p>         <br>                      <br>            <br> </p>
+    <div class="container">
+        <div class="title">Week 5</div>
+
+        <div class="card">
+            <div class="card-header">
+                <h2>CORRECTIE</h2>
+            </div>
+            <div class="card-body">
+                <p>Verbetering Figma uitwerking <br> Ik verbeterde een paar elementen zoals symbolen met zelfde lijndikte, 
+                    de correcte woorden vetgedrukt zetten, rond mijn symbolen overal evenveel witruimte, 
+                    de belangrijkste woorden in kleur zetten…</p>
+            </div>
+        </div>
+    </div>
+
+    <img class="profile-pic" src="assets/img/Algemeen scherm.png" alt="Algemeen scherm">
+    <img class="profile-pic2" src="assets/img/Perronscherm.png" alt="Perronscherm">
+    <img class="profile-pic3" src="assets/img/Wagonscherm.png" alt="Wagonscherm">
+
+    <footer>
+        <p>© 2025 Laurens Abts — Projectdocumentatie PPT1</p>
+    </footer>
+</body>
+</html>
